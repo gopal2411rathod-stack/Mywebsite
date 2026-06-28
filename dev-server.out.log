@@ -1,0 +1,13 @@
+
+> monorepo@0.0.0 dev
+> concurrently --kill-others --raw "npm run dev --prefix apps/web" "npm run dev --prefix apps/pocketbase"
+
+
+> web@0.0.0 dev
+> vite --host :: --port 3000
+
+
+> pocketbase-app@0.0.0 dev
+> .\pocketbase.exe serve --http=0.0.0.0:8090 --encryptionEnv=PB_ENCRYPTION_KEY --hooksWatch=false
+
+Error: listen tcp 0.0.0.0:8090: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
